@@ -1,0 +1,10 @@
+streamlit
+pandas 
+streamlit-pandas 
+scikit-learn
+langchain
+langchain-huggingface
+xgboost 
+dotenv 
+fastapi 
+pydantic 
